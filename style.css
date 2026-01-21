@@ -176,3 +176,15 @@ body {
   width: 200%;
 }
 }
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+  padding: 10px;
+}
+
+th, td {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
